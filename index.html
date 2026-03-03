@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Teste HTTP (GET, POST, PUT, DELETE)</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1><span>API</span> Teste de Métodos HTTP</h1>
+
+<!-- ================= GET ================= -->
+<div class="section get">
+  <h2>Buscar dados</h2>
+  <button onclick="getAll()">GET - Todos</button>
+
+  <input type="number" id="getId" placeholder="ID do post">
+  <button onclick="getById()">GET - Buscar por ID</button>
+
+  <input type="number" id="getUserId" placeholder="userId (Query)">
+  <button onclick="getByUser()">GET - Query Parameter</button>
+</div>
+
+<!-- ================= POST ================= -->
+<div class="section post">
+  <h2>Criar</h2>
+<button onclick="postAuto()">POST - Automático</button>
+
+<textarea id="postBody" placeholder='{"title":"Teste","body":"Conteúdo","userId":1}'></textarea>
+<button onclick="postManual()">POST - Manual (Body)</button>
+</div>
+
+<!-- ================= PUT ================= -->
+<div class="section put">
+  <h2>Atualizar</h2>
+<button onclick="putAuto()">PUT - Atualizar ID 1</button>
+
+<input type="number" id="putId" placeholder="ID para atualizar">
+<button onclick="putManual()">PUT - Atualizar Manual</button>
+</div>
+
+<!-- ================= DELETE ================= -->
+<div class="section delete">
+  <h2>Remover</h2>
+<button onclick="deleteAuto()">DELETE - ID 1</button>
+
+<input type="number" id="deleteId" placeholder="ID para deletar">
+<button onclick="deleteManual()">DELETE - Manual</button>
+</div>
+
+<!-- RESPOSTA -->
+<div class="section response">
+  <h2>Resposta da API</h2>
+  <textarea id="responseArea" readonly></textarea>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

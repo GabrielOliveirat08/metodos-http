@@ -1,0 +1,155 @@
+body {
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+      margin: 0;
+      padding: 40px 24px 60px;
+      background: #f7f6f3;
+      color: #1a1a1a;
+      min-height: 100vh;
+    }
+
+    h1 {
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 500;
+      font-size: 1.25rem;
+      letter-spacing: -0.3px;
+      margin: 0 0 36px;
+      color: #111;
+      max-width: 560px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    h1 span {
+      display: inline-block;
+      font-family: 'DM Mono', monospace;
+      font-size: 0.65rem;
+      font-weight: 400;
+      background: #1a1a1a;
+      color: #f7f6f3;
+      padding: 3px 7px;
+      border-radius: 3px;
+      letter-spacing: 1px;
+      vertical-align: middle;
+      margin-right: 8px;
+      position: relative;
+      top: -1px;
+    }
+
+    .section {
+      margin-bottom: 12px;
+      padding: 20px 22px;
+      border: 1px solid #e2e0db;
+      border-radius: 10px;
+      background: #fff;
+      max-width: 560px;
+      margin-left: auto;
+      margin-right: auto;
+      transition: border-color 0.2s;
+    }
+
+    .section:hover { border-color: #c8c5be; }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 0.72rem;
+      font-family: 'DM Mono', monospace;
+      font-weight: 500;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h2::before {
+      content: attr(data-method);
+      font-size: 0.6rem;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+    }
+
+    .section.get h2::before    { background: #e6f4ee; color: #1a7a4a; content: 'GET'; }
+    .section.post h2::before   { background: #e8eeff; color: #2a4db0; content: 'POST'; }
+    .section.put h2::before    { background: #fef3e2; color: #9a5a00; content: 'PUT'; }
+    .section.delete h2::before { background: #fdecea; color: #b02a2a; content: 'DELETE'; }
+    .section.response h2::before { background: #f0f0f0; color: #555; content: 'RES'; }
+
+    textarea {
+      width: 100%;
+      height: 100px;
+      border: 1px solid #e2e0db;
+      border-radius: 6px;
+      padding: 10px 12px;
+      font-family: 'DM Mono', monospace;
+      font-size: 0.78rem;
+      color: #1a1a1a;
+      background: #faf9f7;
+      resize: vertical;
+      outline: none;
+      transition: border-color 0.15s;
+      display: block;
+      margin: 0 0 10px;
+    }
+
+    textarea:focus { border-color: #aaa; background: #fff; }
+
+    input {
+      width: 100%;
+      padding: 9px 12px;
+      border: 1px solid #e2e0db;
+      border-radius: 6px;
+      font-family: 'DM Mono', monospace;
+      font-size: 0.78rem;
+      color: #1a1a1a;
+      background: #faf9f7;
+      outline: none;
+      transition: border-color 0.15s;
+      display: block;
+      margin: 0 0 10px;
+    }
+
+    input:focus { border-color: #aaa; background: #fff; }
+
+    input::placeholder, textarea::placeholder {
+      color: #b0aca4;
+      font-weight: 400;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px 16px;
+      border: none;
+      border-radius: 6px;
+      font-family: 'DM Mono', monospace;
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      cursor: pointer;
+      transition: opacity 0.15s, transform 0.1s;
+      margin: 0;
+    }
+
+    button:hover { opacity: 0.85; }
+    button:active { transform: scale(0.98); }
+
+    .section.get    button { background: #1a7a4a; color: #fff; }
+    .section.post   button { background: #2a4db0; color: #fff; }
+    .section.put    button { background: #9a5a00; color: #fff; }
+    .section.delete button { background: #b02a2a; color: #fff; }
+
+    #responseArea {
+      height: 160px;
+      background: #faf9f7;
+      color: #333;
+      font-size: 0.75rem;
+      border-color: #e2e0db;
+      margin: 0;
+    }
+    .section.get    { border-left: 3px solid #1a7a4a; }
+    .section.post   { border-left: 3px solid #2a4db0; }
+    .section.put    { border-left: 3px solid #9a5a00; }
+    .section.delete { border-left: 3px solid #b02a2a; }
+    .section.response { border-left: 3px solid #aaa; }
